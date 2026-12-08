@@ -11,7 +11,7 @@ Application pour visualiser les films à l'affiche du cinéma du village, avec l
 Ouvrir avec Live Server sur VS Code (clic droit sur index.html > Open with Live Server)
 
 ## Dépôt GitHub
-Lien à mettre ici : https://github.com/TON-PSEUDO/cinema-dabadji
+https://github.com/17Gaddi2/cinema-dabadji
 
 ## Auteure
-DABADJI Abla Mawusenam Gaddiel - Seules
+DABADJI Abla Mawusenam Gaddiel - Seule
