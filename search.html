@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recherche - Cinéma du Village</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a href="index.html">🎬 Cinéma du Village</a>
+  <nav><a href="index.html">Accueil</a><a href="search.html">Recherche</a></nav>
+</header>
+<main>
+  <h1>Rechercher un film</h1>
+  <form id="searchForm" class="search-bar" role="search">
+    <label for="q" class="sr-only" style="position:absolute;left:-9999px">Rechercher</label>
+    <input type="search" id="q" name="q" placeholder="Ex : Guardians of the Galaxy" autocomplete="off">
+    <button type="submit">Rechercher</button>
+  </form>
+  <div id="results" class="grid" aria-live="polite"></div>
+  <p id="message" role="status"></p>
+  <button id="loadMore" class="btn" hidden>Charger plus de résultats</button>
+</main>
+<script type="module" src="js/search.js"></script>
+</body>
+</html>

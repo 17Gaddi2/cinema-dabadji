@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cinéma du Village - Accueil</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a href="index.html" aria-label="Accueil">🎬 Cinéma du Village</a>
+  <nav><a href="index.html">Accueil</a><a href="search.html">Recherche</a></nav>
+</header>
+<main>
+  <h1>Films tendances</h1>
+  <p>Les films à l'affiche pour les jeunes des villages alentours.</p>
+  <div id="movies" class="grid" aria-live="polite"></div>
+  <p id="message" role="status"></p>
+  <button id="loadMore" class="btn">Charger plus de films</button>
+</main>
+<script type="module" src="js/index.js"></script>
+</body>
+</html>
